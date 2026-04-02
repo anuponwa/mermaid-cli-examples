@@ -1,0 +1,34 @@
+---
+config:
+  layout: dagre
+---
+flowchart TB
+ subgraph subGraph0["Problem Type"]
+        A1["Unconstrained Optimisation"]
+        A2["Constrained Optimisation"]
+  end
+ subgraph subGraph1["Problem Type"]
+        B1["Continuous"]
+        B2["Discrete / Combinatorial"]
+  end
+ subgraph Formulation["Formulation"]
+ direction TB
+        C1["LP"]
+        C3["NLP"]
+        C4["IP"]
+        C5["MIP"]
+        C6["CP"]
+  end
+ subgraph Algorithms["Algorithms"]
+ direction TB
+        D1["Simplex / Interior Point"]
+        D2["Branch & Bound"]
+        D3["Constraint Propagation"]
+        D4["Gradient Descent"]
+        D5["Metaheuristics"]
+        D6["MCMC / Sampling"]
+  end
+    A["Optimisation"] --> A1 & A2 & B1 & B2
+    B1 --> C1 & C3
+    B2 --> C4 & C5 & C6
+    Formulation --> Algorithms

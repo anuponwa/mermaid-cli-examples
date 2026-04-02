@@ -1,0 +1,14 @@
+{
+  "theme": "neutral",
+  "themeVariables": {
+    "fontFamily": "JetBrainsMono Nerd Font",
+    "fontSize": "16px",
+    "primaryColor": "#ffffff",
+    "primaryBorderColor": "#1f2937",
+    "lineColor": "#374151",
+    "textColor": "#111827"
+  },
+  "flowchart": {
+    "curve": "rounded"
+  }
+}
